@@ -8,7 +8,13 @@ const app = new App({
   signingSecret: process.env.SLACK_SIGNING_SECRET!,
 });
 
+app.event("member_joined_channel", async ({ event, say }) => {
+  if (event.channel === process.env.CHANNEL_ID) {
+    await say(`¡Bienvenido/a <@${event.user}>! 🎉`);
+  }
+});
+
 (async () => {
   await app.start(process.env.PORT || 3000);
-  app.logger.info("¡Bolt app is running!");
+  app.logger.info("⚡️ Bolt app is running!");
 })();
