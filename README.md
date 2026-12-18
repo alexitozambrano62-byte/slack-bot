@@ -9,7 +9,7 @@ A Slack bot that welcomes new members to a channel, built for Hack Club Advent.
 
 ## Demo
 Try it in my public Slack channel: 
-https://app.slack.com/client/E09V59WQY1E/C0CTW7MSTJ9
+https://hackclub.enterprise.slack.com/archives/C0CTW7MSTJ9
 
 ## Built with
 - Node.js and TypeScript
